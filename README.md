@@ -580,7 +580,7 @@ Police Quest: SWAT ${\color{Blue}SCI}$ (Game version 1.0c, Interpreter version 2
 **Note from ScummVM detection tables: <code style="color : blue">Executable scanning reports "2.100.002", VERSION file reports "1.0c" Original DOS/Windows release VERSION file reports "1.000" is the same.</code>**
 
 Police Quest: SWAT ${\color{Blue}SCI}$ (Game version 1.100, Interpreter version 2.100.002) Tested<br>
-Police Quest: SWAT ${\color{Blue}SCI}$ (Game version 1.100, Interpreter version 2.100.002) French - ${\color{Red}Missing}$<br>
+Police Quest: SWAT ${\color{Blue}SCI}$ (Game version 1.100, Interpreter version 2.100.002) French - Tested
 
 Police Quest: SWAT ${\color{Blue}SCI}$ (Game version*, Interpreter version*) Japanese - ${\color{Red}Missing}$<br>
 **Note: <code style="color : blue">There is a Japanese edition, although the game is likely in English. I haven't found any information about the game's version number or the interpreter version. See [ScummVM SCI/Sierra Pioneer Wiki](https://wiki.scummvm.org/index.php?title=SCI/Sierra_Pioneer).</code>**
