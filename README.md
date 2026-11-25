@@ -11,6 +11,8 @@ I'd like to take this opportunity to say a friendly hello to Chris Benshoof, aka
 
 Special thanks to Collector for his Sierra Version Tool software.
 
+We're grateful to Ben Castricum for creating UNP, which unpacks Sierra game interpreter executables and helps identify their versions.
+
 I'd also like to say hello to friends of the translation forums, Abandonware-forums.org by Abandonware France, Planete-aventure.net, Obsolete-tears.com/forum/index.php, AbandonSocios.org, OldGamesItalia.net, Forum.Arena80.it, Compiware-forum.de, Old-Games.ru, etc.
 
 Many thanks to Doomlazer, friend, teammate and Sierra games enthusiast!
