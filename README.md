@@ -13,6 +13,8 @@ Special thanks to Collector for his Sierra Version Tool software.
 
 We're grateful to Ben Castricum for creating UNP, which unpacks Sierra game interpreter executables and helps identify their versions.
 
+**Note:** If Sierra Version Tool and UNP report different interpreter version numbers, Sluice Box considers the version number obtained by unpacking the executable to be the most accurate. Personally, I would list the numbers reported by Sierra Version Tool and UNP separately.
+
 I'd also like to say hello to friends of the translation forums, Abandonware-forums.org by Abandonware France, Planete-aventure.net, Obsolete-tears.com/forum/index.php, AbandonSocios.org, OldGamesItalia.net, Forum.Arena80.it, Compiware-forum.de, Old-Games.ru, etc.
 
 Many thanks to Doomlazer, friend, teammate and Sierra games enthusiast!
@@ -561,10 +563,8 @@ Police Quest 3 ${\color{Blue}SCI}$ (Game version 1.000, Interpreter version 1.pq
 
 **Note: <code style="color : blue">Some boxes indicated "VGA/EGA/Tandy SOLD SEPARATELY".</code>**
 
-Police Quest 3 ${\color{Green}LOWRES-EGA}$ ${\color{Blue}SCI}$ (Game version 1.000, Interpreter version 1.pq3.011) Tested<br>
-**Note: <code style="color : blue">The decompression of the file SCIDHUV.EXE report 1.pq3.018.</code>**
-
 Police Quest 3 ${\color{Green}LOWRES-EGA}$ ${\color{Blue}SCI}$ (Game version 1.000, Interpreter version 1.pq3.018) Tested<br>
+**Note: <code style="color : blue">For SCIDHUV.EXE, UNP reports interpreter version 1.pq3.018, while Sierra Version Tool reports 1.pq3.011.</code>**
 
 Police Quest 4 ${\color{Blue}SCI}$ (Game version 1.000, Interpreter version 2.000.000) Tested<br>
 Police Quest 4 ${\color{Blue}SCI}$ (Game version 1.000, Interpreter version 2.000.000) French - Tested<br>
