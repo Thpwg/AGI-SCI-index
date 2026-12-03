@@ -11,7 +11,7 @@ I'd like to take this opportunity to say a friendly hello to Chris Benshoof, aka
 
 Special thanks to Collector for his Sierra Version Tool software.
 
-We're grateful to Ben Castricum for creating UNP, which unpacks Sierra game interpreter executables and helps identify their versions.
+We're grateful to Ben Castricum for creating UNP (Executable Unpacker), which unpacks Sierra game interpreter executables and helps identify their versions.
 
 **Note:** If Sierra Version Tool and UNP report different interpreter version numbers, Sluicebox considers the version number obtained by unpacking the executable to be the most accurate. Personally, I would list the numbers reported by Sierra Version Tool and UNP separately.
 
